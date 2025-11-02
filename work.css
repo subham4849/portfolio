@@ -1,0 +1,33 @@
+body{
+ background-color : rgb(12, 17, 40);
+}
+h1{
+    color : white ;
+    text-align : center;
+    font-weight : bold ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 0capx 0px 5px black;
+}
+h2{
+    color : white ;
+    margin-left: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight : bold;
+}
+li{
+    color : rgb(255, 255, 255) ;
+    font-family: sans-serif;
+    margin-left : 3%;
+    margin-right : 3%;
+    
+}
+button{
+    border-radius : 7px;
+}
+#h{
+    width : 60px;
+    height : 30px;
+    position : fixed;
+    top : 10px;
+    right : 10px;
+}
